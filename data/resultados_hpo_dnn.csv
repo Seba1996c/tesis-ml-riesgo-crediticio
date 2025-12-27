@@ -1,0 +1,15 @@
+<<<<<<< HEAD:proyecto/data/resultados_hpo_dnn.csv
+name,units_1,units_2,units_3,dropout,learning_rate,batch_size,best_val_auc
+DNN_64x32_dropout0.3_lr1e-3,64,32,,0.3,0.001,256,0.5283204913139343
+DNN_128x64x32_dropout0.3_lr1e-3,128,64,32.0,0.3,0.001,256,0.5177593231201172
+DNN_128x64_dropout0.4_lr5e-4,128,64,,0.4,0.0005,256,0.5143277049064636
+DNN_256x128x64_dropout0.3_lr5e-4,256,128,64.0,0.3,0.0005,512,0.4978660047054291
+DNN_128x64x32_dropout0.2_lr1e-4,128,64,32.0,0.2,0.0001,256,0.49176859855651855
+=======
+name,units_1,units_2,units_3,dropout,learning_rate,batch_size,best_val_auc
+DNN_64x32_dropout0.3_lr1e-3,64,32,,0.3,0.001,256,0.539061427116394
+DNN_128x64x32_dropout0.3_lr1e-3,128,64,32.0,0.3,0.001,256,0.5175897479057312
+DNN_256x128x64_dropout0.3_lr5e-4,256,128,64.0,0.3,0.0005,512,0.5127491354942322
+DNN_128x64_dropout0.4_lr5e-4,128,64,,0.4,0.0005,256,0.5057307481765747
+DNN_128x64x32_dropout0.2_lr1e-4,128,64,32.0,0.2,0.0001,256,0.4997909367084503
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/resultados_hpo_dnn.csv

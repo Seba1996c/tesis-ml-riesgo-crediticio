@@ -1,0 +1,9 @@
+<<<<<<< HEAD:proyecto/data/tabla_distribucion_train_test_target.csv
+default_flag,train_frecuencia,train_porcentaje,test_frecuencia,test_porcentaje
+0,37988,94.97,9497,94.97
+1,2012,5.03,503,5.03
+=======
+default_flag,train_frecuencia,train_porcentaje,test_frecuencia,test_porcentaje
+0,37988,94.97,9497,94.97
+1,2012,5.03,503,5.03
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/tabla_distribucion_train_test_target.csv

@@ -1,0 +1,9 @@
+<<<<<<< HEAD:proyecto/data/resumen_split_80_20.csv
+conjunto,observaciones,porcentaje
+train,40000,80.0
+test,10000,20.0
+=======
+conjunto,observaciones,porcentaje
+train,40000,80.0
+test,10000,20.0
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/resumen_split_80_20.csv

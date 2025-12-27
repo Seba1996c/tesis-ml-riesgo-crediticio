@@ -1,0 +1,9 @@
+<<<<<<< HEAD:proyecto/data/tabla_metricas_modelos_baseline.csv
+modelo,Accuracy_train,F1_train,AUC_train,Accuracy_test,F1_test,AUC_test
+Dummy (mayoría de clase),0.9497,0.0,0.5,0.9497,0.0,0.5
+Regresión Logística (baseline),0.9497,0.0,0.9798,0.9497,0.0,0.5062
+=======
+modelo,Accuracy_train,F1_train,AUC_train,Accuracy_test,F1_test,AUC_test
+Dummy (mayoría de clase),0.9497,0.0,0.5,0.9497,0.0,0.5
+Regresión Logística (baseline),0.9497,0.0,0.9798,0.9497,0.0,0.5062
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/tabla_metricas_modelos_baseline.csv

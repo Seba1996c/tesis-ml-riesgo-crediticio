@@ -1,0 +1,29 @@
+<<<<<<< HEAD:proyecto/data/tabla_estadisticos_por_target_para_tesis.csv
+,0,1
+monto_transaccion (mean),500779.228,495545.654
+monto_transaccion (median),346709.0,347961.0
+monto_transaccion (std),501365.115,498748.638
+frecuencia_transacciones (mean),5.008,4.949
+frecuencia_transacciones (median),5.0,5.0
+frecuencia_transacciones (std),2.239,2.184
+plazo_pago (mean),48.046,47.946
+plazo_pago (median),45.0,45.0
+plazo_pago (std),25.819,25.796
+retardo_pago (mean),2.0,1.986
+retardo_pago (median),2.0,2.0
+retardo_pago (std),1.411,1.423
+=======
+,0,1
+monto_transaccion (mean),500779.228,495545.654
+monto_transaccion (median),346709.0,347961.0
+monto_transaccion (std),501365.115,498748.638
+frecuencia_transacciones (mean),5.008,4.949
+frecuencia_transacciones (median),5.0,5.0
+frecuencia_transacciones (std),2.239,2.184
+plazo_pago (mean),48.046,47.946
+plazo_pago (median),45.0,45.0
+plazo_pago (std),25.819,25.796
+retardo_pago (mean),2.0,1.986
+retardo_pago (median),2.0,2.0
+retardo_pago (std),1.411,1.423
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/tabla_estadisticos_por_target_para_tesis.csv

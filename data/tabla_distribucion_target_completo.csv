@@ -1,0 +1,9 @@
+<<<<<<< HEAD:proyecto/data/tabla_distribucion_target_completo.csv
+default_flag,frecuencia
+0,47485
+1,2515
+=======
+default_flag,frecuencia
+0,47485
+1,2515
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/tabla_distribucion_target_completo.csv

@@ -1,0 +1,13 @@
+<<<<<<< HEAD:proyecto/data/tabla_estadisticos_por_target.csv
+,monto_transaccion,monto_transaccion,monto_transaccion,frecuencia_transacciones,frecuencia_transacciones,frecuencia_transacciones,plazo_pago,plazo_pago,plazo_pago,retardo_pago,retardo_pago,retardo_pago
+,mean,median,std,mean,median,std,mean,median,std,mean,median,std
+morosidad_actual,,,,,,,,,,,,
+0,500779.228,346709.0,501365.115,5.008,5.0,2.239,48.046,45.0,25.819,2.0,2.0,1.411
+1,495545.654,347961.0,498748.638,4.949,5.0,2.184,47.946,45.0,25.796,1.986,2.0,1.423
+=======
+,monto_transaccion,monto_transaccion,monto_transaccion,frecuencia_transacciones,frecuencia_transacciones,frecuencia_transacciones,plazo_pago,plazo_pago,plazo_pago,retardo_pago,retardo_pago,retardo_pago
+,mean,median,std,mean,median,std,mean,median,std,mean,median,std
+morosidad_actual,,,,,,,,,,,,
+0,500779.228,346709.0,501365.115,5.008,5.0,2.239,48.046,45.0,25.819,2.0,2.0,1.411
+1,495545.654,347961.0,498748.638,4.949,5.0,2.184,47.946,45.0,25.796,1.986,2.0,1.423
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/tabla_estadisticos_por_target.csv

@@ -1,0 +1,7 @@
+<<<<<<< HEAD:proyecto/data/tabla_metricas_modelo_dnn.csv
+modelo,Accuracy_train,F1_train,AUC_train,Accuracy_test,F1_test,AUC_test
+Red Neuronal Profunda (DNN),0.9497,0.0,0.5521,0.9497,0.0,0.4937
+=======
+modelo,Accuracy_train,F1_train,AUC_train,Accuracy_test,F1_test,AUC_test
+Red Neuronal Profunda (DNN),0.9497,0.0,0.5493,0.9497,0.0,0.4912
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/tabla_metricas_modelo_dnn.csv

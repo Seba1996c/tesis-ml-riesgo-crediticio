@@ -1,0 +1,13 @@
+<<<<<<< HEAD:proyecto/data/tabla_metricas_comparativa_final_para_tesis.csv
+modelo,Accuracy_test,F1_test,AUC_test
+Dummy (mayoría de clase),0.9497,0.0,0.5
+Regresión Logística (baseline),0.9497,0.0,0.5062
+Red Neuronal Profunda (DNN),0.9497,0.0,0.4937
+DNN optimizado (DNN_64x32_dropout0.3_lr1e-3),0.9497,0.0,0.5134
+=======
+modelo,Accuracy_test,F1_test,AUC_test
+Dummy (mayoría de clase),0.9497,0.0,0.5
+Regresión Logística (baseline),0.9497,0.0,0.5062
+Red Neuronal Profunda (DNN),0.9497,0.0,0.4912
+DNN optimizado (DNN_64x32_dropout0.3_lr1e-3),0.9497,0.0,0.4903
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/tabla_metricas_comparativa_final_para_tesis.csv

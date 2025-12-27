@@ -1,0 +1,25 @@
+<<<<<<< HEAD:proyecto/data/tabla_correlacion_num_target.csv
+,correlacion_con_target
+pago_incumplido,0.006
+score_crediticio,0.006
+frecuencia_transacciones,-0.006
+ingresos_mensuales,0.004
+n_creditos_activos,-0.003
+monto_transaccion,-0.002
+retardo_pago,-0.002
+historial_morosidad,-0.001
+plazo_pago,-0.001
+saldo_promedio_3m,-0.001
+=======
+,correlacion_con_target
+pago_incumplido,0.006
+score_crediticio,0.006
+frecuencia_transacciones,-0.006
+ingresos_mensuales,0.004
+n_creditos_activos,-0.003
+monto_transaccion,-0.002
+retardo_pago,-0.002
+historial_morosidad,-0.001
+plazo_pago,-0.001
+saldo_promedio_3m,-0.001
+>>>>>>> dcf3bab (Refactor: limpieza de código y mejoras en preprocesamiento):proyecto/documentos/parte 1/data/tabla_correlacion_num_target.csv
